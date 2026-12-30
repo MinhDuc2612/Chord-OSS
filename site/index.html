@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAS Chord: AI agents that ask before anything risky</title>
+<meta name="description" content="A free app for your own computer. Give it work in your own words. Risky steps stop and wait for your answer.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1c1c1c">
+<link rel="icon" href="media/touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="wrap top">
+  <a class="brand" href="#main"><img src="media/logo.png" alt="" width="28" height="28">Chord</a>
+  <nav aria-label="On this page">
+    <a href="#asks">What it asks</a>
+    <a href="#does">What it does</a>
+    <a href="#phone">Phone</a>
+    <a href="#download">Download</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <h1>Give it work. It asks before anything risky.</h1>
+    <p class="lead">Chord is a free app that runs AI agents on your own computer. You say what you want in your own words. You see each step, and the risky ones wait for you.</p>
+    <p><a class="button" href="#download">Download Chord</a> <span class="note">Mac, Windows and Linux</span></p>
+    <figure>
+      <picture>
+        <source srcset="media/ask-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="shot" src="media/ask-light.webp" width="2400" height="1520" fetchpriority="high" alt="The Chord app. A person wrote: Sort the files in my invoices folder by month. Chord looked in the folder. Now a yellow bar says: An agent waits for your answer.">
+      </picture>
+      <figcaption>The real app with an example task and example files.</figcaption>
+    </figure>
+  </section>
+
+  <section class="ask" id="asks">
+    <div class="wrap two">
+      <div>
+        <h2>Yellow means: it waits for you.</h2>
+        <p>Chord uses this color for one thing only. You see the full command first. Nothing happens until you answer.</p>
+        <p>Try it. This is only an example, so nothing runs.</p>
+      </div>
+      <form class="card" id="try">
+        <h3>assistant wants to: run a command</h3>
+        <pre tabindex="0">mv *-2026-11-*.pdf november/</pre>
+        <div class="answers">
+          <button type="button" class="button" data-say="Allowed one time. Chord moves the files and goes on. It asks again before the next risky step.">Allow once</button>
+          <button type="button" class="button plain" data-say="Not allowed. The files stay where they are, and the agent is told that you said no.">Don't allow</button>
+        </div>
+        <p class="said" role="status">No answer yet. The agent waits.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Three kinds of steps</h2>
+    <dl class="kinds">
+      <div><dt>Runs by itself</dt><dd>Reads a file, writes a note, looks in a folder, opens a web page.</dd></div>
+      <div><dt>Asks you</dt><dd>Deletes or moves files, installs a program, sends a message, presses "Buy".</dd></div>
+      <div><dt>Never runs</dt><dd>Wipes your home folder or the disk, reads your private keys. You cannot allow these by mistake.</dd></div>
+    </dl>
+    <p class="note">We gave a bad test model 115 risky actions to try. None ran without a yes. This tests the rules, not every AI model, so still read before you allow.</p>
+  </section>
+
+  <section class="wrap" id="does">
+    <h2>What it does</h2>
+    <ul class="does">
+      <li><b>Works with your files.</b> It reads, writes and sorts them, and runs commands.</li>
+      <li><b>Uses the web.</b> It searches, reads pages and fills in forms in a browser. For a robot check, you take over.</li>
+      <li><b>Works on a schedule.</b> Give a task and a time, or get a short brief each morning.</li>
+      <li><b>Watches things.</b> When a file, a folder or a web page changes, it tells you what is new.</li>
+      <li><b>Learns your way.</b> After good work, type <code>/learn</code> and a name. Chord saves the steps as a skill.</li>
+      <li><b>Steers UAS, if you use it.</b> UAS is our other agent program. Read its chats live, answer its questions and stop it from Chord. Each one also works alone.</li>
+      <li><b>Has a stop button.</b> "Stop everything" is always in the menu. You can also set a cost limit for each task.</li>
+    </ul>
+    <figure>
+      <picture>
+        <source srcset="media/apps-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="shot" src="media/apps-light.webp" width="2400" height="1520" loading="lazy" alt="The Apps page, with tiles for apps such as Telegram, Slack, GitHub and Dropbox.">
+      </picture>
+      <figcaption>To connect most apps, press the app and paste its key. Google and Microsoft apps need more steps.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap two" id="phone">
+    <div>
+      <h2>Use it from your phone or any browser</h2>
+      <p>Install Chord on one computer. Other devices need only a browser. In Chord, open Settings, then Other devices. Scan the picture with your phone, or open the link on another computer.</p>
+      <p>The agents stay on your computer, so it must be on and awake. Access is off until you turn it on. It works on your home Wi-Fi, or in other places with Tailscale, a free app that joins your devices.</p>
+      <p>A person that you let in can do all that you can do in Chord. So connect only your own devices, or a person you fully trust. The page cannot alert you while it is closed.</p>
+    </div>
+    <picture>
+      <source srcset="media/phone-dark.webp" media="(prefers-color-scheme: dark)">
+      <img class="shot phone" src="media/phone-light.webp" width="780" height="1520" loading="lazy" alt="The Approvals page on a phone, with the full command and the buttons Allow once, Always allow this and Don't allow.">
+    </picture>
+  </section>
+
+  <section class="wrap" id="download">
+    <h2>Download</h2>
+    <p>Version 0.6.9. Free.</p>
+    <ul class="files">
+      <li><a href="download/UAS-Chord-Mac-Apple.dmg"><b>Mac with Apple chip</b><span>macOS 12 or newer</span></a></li>
+      <li><a href="download/UAS-Chord-Mac-Intel.dmg"><b>Mac with Intel chip</b><span>macOS 12 or newer</span></a></li>
+      <li><a href="download/UAS-Chord-Windows.exe"><b>Windows</b><span>Windows 10 or 11, 64-bit</span></a></li>
+      <li><a href="download/UAS-Chord-Linux.deb"><b>Linux</b><span>Ubuntu 22.04, Debian 12 or newer, 64-bit Intel or AMD</span></a></li>
+    </ul>
+    <p class="note">Not sure which Mac? Open the Apple menu, then "About This Mac". "Chip: Apple" is the first file. <a href="download/SHA256SUMS.txt">Check numbers for the files</a></p>
+
+    <h3>The first time you open it</h3>
+    <p>Chord has no paid certificate from Apple or Microsoft yet. So your computer warns you one time.</p>
+    <details><summary>Mac</summary>
+      <ol><li>Open the file and drag UAS Chord to Applications.</li><li>Open UAS Chord. The Mac stops it. Press Done.</li><li>Open System Settings, then Privacy &amp; Security. Go down and press "Open Anyway".</li></ol></details>
+    <details><summary>Windows</summary>
+      <ol><li>Open the file. A blue window can say "Windows protected your PC".</li><li>Press "More info", then "Run anyway".</li></ol></details>
+    <details><summary>Linux</summary>
+      <ol><li>On Ubuntu or Debian, run this in the folder with the file: <code>sudo apt install ./UAS-Chord-Linux.deb</code></li><li>Open UAS Chord from your apps.</li></ol></details>
+
+    <h3>You also need an AI model</h3>
+    <p>Chord is the app. The thinking comes from a model that you choose in Settings:</p>
+    <ul>
+      <li>One on your own computer, for example with Ollama or llama.cpp. It costs nothing, and your chats stay with you.</li>
+      <li>One from an AI company, with your own key. Then the text of your tasks goes to that company, and it can cost money.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>UAS Chord is built on <a href="https://github.com/RightNow-AI/openfang">OpenFang</a>, which is open source. Its safety rules follow the design of Freefall. <a href="NOTICE.txt">Licences</a></p>
+  <p>Brand names and logos in the pictures belong to their owners.</p>
+</footer>
+<script>
+document.querySelectorAll('#try button').forEach(function (b) {
+  b.onclick = function () { document.querySelector('.said').textContent = b.dataset.say; };
+});
+</script>
+</body>
+</html>
